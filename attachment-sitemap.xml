@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- This sitemap was dynamically generated on September 1, 2026 at 8:05 PM by All in One SEO v5.0.1.1 - the original SEO plugin for WordPress. -->
+<!-- This sitemap was dynamically generated on December 6, 2026 at 10:01 PM by All in One SEO v5.0.6.1 - the original SEO plugin for WordPress. -->
 
 <?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
 <urlset
@@ -6788,16 +6788,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2014/01/using-powershell-to-filter-and-sort-iis-binding-info/gci_sites2/]]></loc>
-		<lastmod><![CDATA[2014-01-22T08:15:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/gci_sites2.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2014/01/using-powershell-to-filter-and-sort-iis-binding-info/gci_sites3/]]></loc>
 		<lastmod><![CDATA[2014-01-22T08:15:56+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -6805,6 +6795,16 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2014/01/gci_sites3.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2014/01/using-powershell-to-filter-and-sort-iis-binding-info/gci_sites2/]]></loc>
+		<lastmod><![CDATA[2014-01-22T08:15:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/gci_sites2.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -8048,16 +8048,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/05/my-home-server-lab-setup-video-gallery/dsc00460/]]></loc>
-		<lastmod><![CDATA[2013-05-06T18:26:30+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/05/DSC00460.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2013/05/my-home-server-lab-setup-video-gallery/iogear_kvm/]]></loc>
 		<lastmod><![CDATA[2013-05-06T18:26:30+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -8065,6 +8055,16 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2013/05/IOGear_KVM.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/05/my-home-server-lab-setup-video-gallery/dsc00460/]]></loc>
+		<lastmod><![CDATA[2013-05-06T18:26:30+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/05/DSC00460.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -8328,16 +8328,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/04/umbraco-6-stuck-at-connecting-to-database-5-complete-when-using-iis-7-5-mysql-5-5/umbraco2/]]></loc>
-		<lastmod><![CDATA[2013-04-03T05:37:45+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/04/umbraco2.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2013/04/umbraco-6-stuck-at-connecting-to-database-5-complete-when-using-iis-7-5-mysql-5-5/umbraco2_thumb/]]></loc>
 		<lastmod><![CDATA[2013-04-03T05:37:45+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -8345,6 +8335,16 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2013/04/umbraco2_thumb.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/04/umbraco-6-stuck-at-connecting-to-database-5-complete-when-using-iis-7-5-mysql-5-5/umbraco2/]]></loc>
+		<lastmod><![CDATA[2013-04-03T05:37:45+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/04/umbraco2.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -8468,16 +8468,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/12/benjamin-trail-np-bi-pod-install/20121209_151305/]]></loc>
-		<lastmod><![CDATA[2012-12-09T21:37:22+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/12/20121209_151305.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2012/12/benjamin-trail-np-bi-pod-install/20121209_151348/]]></loc>
 		<lastmod><![CDATA[2012-12-09T21:37:22+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -8485,6 +8475,16 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2012/12/20121209_151348.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/12/benjamin-trail-np-bi-pod-install/20121209_151305/]]></loc>
+		<lastmod><![CDATA[2012-12-09T21:37:22+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/12/20121209_151305.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -8978,16 +8978,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/openoffice-org/writer/]]></loc>
-		<lastmod><![CDATA[2012-03-25T08:44:45+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/writer.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2012/03/openoffice-org/writer_small/]]></loc>
 		<lastmod><![CDATA[2012-03-25T08:44:45+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -8995,6 +8985,16 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2012/03/writer_small.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/openoffice-org/writer/]]></loc>
+		<lastmod><![CDATA[2012-03-25T08:44:45+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/writer.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9118,16 +9118,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_7/]]></loc>
-		<lastmod><![CDATA[2012-03-11T17:10:40+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/cf_7.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_7_small/]]></loc>
 		<lastmod><![CDATA[2012-03-11T17:10:40+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -9138,13 +9128,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_6/]]></loc>
-		<lastmod><![CDATA[2012-03-11T17:10:39+00:00]]></lastmod>
+		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_7/]]></loc>
+		<lastmod><![CDATA[2012-03-11T17:10:40+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/cf_6.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/cf_7.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9158,13 +9148,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_5/]]></loc>
-		<lastmod><![CDATA[2012-03-11T17:10:38+00:00]]></lastmod>
+		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_6/]]></loc>
+		<lastmod><![CDATA[2012-03-11T17:10:39+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/cf_5.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/cf_6.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9178,13 +9168,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_4/]]></loc>
-		<lastmod><![CDATA[2012-03-11T17:10:37+00:00]]></lastmod>
+		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_5/]]></loc>
+		<lastmod><![CDATA[2012-03-11T17:10:38+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/cf_4.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/cf_5.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9198,13 +9188,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_3/]]></loc>
-		<lastmod><![CDATA[2012-03-11T17:10:36+00:00]]></lastmod>
+		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_4/]]></loc>
+		<lastmod><![CDATA[2012-03-11T17:10:37+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/cf_3.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/cf_4.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9218,13 +9208,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_2/]]></loc>
-		<lastmod><![CDATA[2012-03-11T17:10:35+00:00]]></lastmod>
+		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_3/]]></loc>
+		<lastmod><![CDATA[2012-03-11T17:10:36+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/cf_2.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/cf_3.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9238,13 +9228,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_1/]]></loc>
-		<lastmod><![CDATA[2012-03-11T17:10:34+00:00]]></lastmod>
+		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_2/]]></loc>
+		<lastmod><![CDATA[2012-03-11T17:10:35+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/cf_1.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/cf_2.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9258,6 +9248,16 @@
 		</image:image>
 	</url>
 	<url>
+		<loc><![CDATA[/2012/03/diy-8gb-solid-state-drive-for-35/cf_1/]]></loc>
+		<lastmod><![CDATA[2012-03-11T17:10:34+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/cf_1.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
 		<loc><![CDATA[/wallpaper-jpg/]]></loc>
 		<lastmod><![CDATA[2012-03-09T09:03:04+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -9265,16 +9265,6 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2012/03/wallpaper.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/maverick_programs/]]></loc>
-		<lastmod><![CDATA[2012-03-05T09:34:34+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/maverick_programs.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9288,13 +9278,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/maverick_lockscreen/]]></loc>
-		<lastmod><![CDATA[2012-03-05T09:34:33+00:00]]></lastmod>
+		<loc><![CDATA[/maverick_programs/]]></loc>
+		<lastmod><![CDATA[2012-03-05T09:34:34+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/maverick_lockscreen.png]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/maverick_programs.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9305,6 +9295,16 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2012/03/maverick_phone.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/maverick_lockscreen/]]></loc>
+		<lastmod><![CDATA[2012-03-05T09:34:33+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/maverick_lockscreen.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9378,13 +9378,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/eclipse_programs_small/]]></loc>
+		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/elipse_2_small/]]></loc>
 		<lastmod><![CDATA[2012-03-04T12:59:22+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/eclipse_programs_small.png]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/elipse_2_small.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9398,23 +9398,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/elipse_2_small/]]></loc>
+		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/eclipse_programs_small/]]></loc>
 		<lastmod><![CDATA[2012-03-04T12:59:22+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/elipse_2_small.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/eclipse_phone_small/]]></loc>
-		<lastmod><![CDATA[2012-03-04T12:59:21+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/eclipse_phone_small.png]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/eclipse_programs_small.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9428,23 +9418,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/eclipse_media/]]></loc>
-		<lastmod><![CDATA[2012-03-04T12:59:20+00:00]]></lastmod>
+		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/eclipse_phone_small/]]></loc>
+		<lastmod><![CDATA[2012-03-04T12:59:21+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/eclipse_media.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/eclipse_media_small/]]></loc>
-		<lastmod><![CDATA[2012-03-04T12:59:20+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/eclipse_media_small.png]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/eclipse_phone_small.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9458,13 +9438,23 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/eclipse_home/]]></loc>
-		<lastmod><![CDATA[2012-03-04T12:59:19+00:00]]></lastmod>
+		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/eclipse_media_small/]]></loc>
+		<lastmod><![CDATA[2012-03-04T12:59:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/eclipse_home.png]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/eclipse_media_small.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/eclipse_media/]]></loc>
+		<lastmod><![CDATA[2012-03-04T12:59:20+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/eclipse_media.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9478,13 +9468,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/safestrap_mountsandstorage/]]></loc>
-		<lastmod><![CDATA[2012-03-04T12:56:56+00:00]]></lastmod>
+		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/eclipse_home/]]></loc>
+		<lastmod><![CDATA[2012-03-04T12:59:19+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/safestrap_mountsandstorage.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/eclipse_home.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9495,6 +9485,16 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2012/03/safestrap_mountsandstorage_small.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/safestrap_mountsandstorage/]]></loc>
+		<lastmod><![CDATA[2012-03-04T12:56:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/safestrap_mountsandstorage.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9558,16 +9558,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/safestrap_splash/]]></loc>
-		<lastmod><![CDATA[2012-03-04T12:46:25+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/safestrap_splash.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/safestrap_splash_small/]]></loc>
 		<lastmod><![CDATA[2012-03-04T12:46:25+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -9578,13 +9568,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/safestrap_install/]]></loc>
-		<lastmod><![CDATA[2012-03-04T12:44:42+00:00]]></lastmod>
+		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/safestrap_splash/]]></loc>
+		<lastmod><![CDATA[2012-03-04T12:46:25+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/safestrap_install.png]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/safestrap_splash.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9595,6 +9585,16 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2012/03/safestrap_install_small.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/safestrap_install/]]></loc>
+		<lastmod><![CDATA[2012-03-04T12:44:42+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/safestrap_install.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9638,16 +9638,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2007-trailblazer-ss-awd-ls2-6-0l/camera-360-2/]]></loc>
-		<lastmod><![CDATA[2012-03-04T10:45:02+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/tbssback_small.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2007-trailblazer-ss-awd-ls2-6-0l/camera-360-3/]]></loc>
 		<lastmod><![CDATA[2012-03-04T10:45:02+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -9655,6 +9645,16 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2012/03/tbssfront.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2007-trailblazer-ss-awd-ls2-6-0l/camera-360-2/]]></loc>
+		<lastmod><![CDATA[2012-03-04T10:45:02+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/tbssback_small.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9678,16 +9678,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/camaro/camaro2_small/]]></loc>
-		<lastmod><![CDATA[2012-03-04T10:21:49+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/camaro2_small.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/camaro3/]]></loc>
 		<lastmod><![CDATA[2012-03-04T10:21:49+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -9698,13 +9688,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/camaro/camaro_stereo_small/]]></loc>
-		<lastmod><![CDATA[2012-03-04T10:21:48+00:00]]></lastmod>
+		<loc><![CDATA[/camaro/camaro2_small/]]></loc>
+		<lastmod><![CDATA[2012-03-04T10:21:49+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/camaro_stereo_small.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/camaro2_small.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9718,13 +9708,13 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/camaro/camaro_small/]]></loc>
-		<lastmod><![CDATA[2012-03-04T10:21:47+00:00]]></lastmod>
+		<loc><![CDATA[/camaro/camaro_stereo_small/]]></loc>
+		<lastmod><![CDATA[2012-03-04T10:21:48+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/camaro_small.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/camaro_stereo_small.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -9735,6 +9725,16 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2012/03/camaro_stereo.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/camaro/camaro_small/]]></loc>
+		<lastmod><![CDATA[2012-03-04T10:21:47+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/camaro_small.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>

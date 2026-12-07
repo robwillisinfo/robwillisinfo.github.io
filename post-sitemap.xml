@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- This sitemap was dynamically generated on September 1, 2026 at 8:05 PM by All in One SEO v5.0.1.1 - the original SEO plugin for WordPress. -->
+<!-- This sitemap was dynamically generated on December 6, 2026 at 10:01 PM by All in One SEO v5.0.6.1 - the original SEO plugin for WordPress. -->
 
 <?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
 <urlset
@@ -250,34 +250,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/how-to-tversity-media-server/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:57+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/how-to-installing-unsigned-drivers-on-windows-7-x64/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:57+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/how-to-setting-up-a-ps3-media-server/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:57+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/how-to-rooting-a-moto-droid-3-with-the-one-click-method/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:57+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/droid_3.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2012/03/how-to-loading-custom-roms-on-a-motorola-droid-3/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:57+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -312,13 +284,145 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/how-to-iis-7-quick-install-on-windows-server-2008-r2/]]></loc>
+		<loc><![CDATA[/2012/03/how-to-rooting-a-moto-droid-3-with-the-one-click-method/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:57+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/droid_3.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/how-to-setting-up-a-ps3-media-server/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:57+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/how-to-installing-unsigned-drivers-on-windows-7-x64/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:57+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/how-to-tversity-media-server/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:57+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/software-essentials-for-any-windows-machine/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/how-to-windows-server-2008-iis-7-part-2-secure-ftp-setup/]]></loc>
+		<loc><![CDATA[/2012/03/openoffice-org/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/writer_small.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/calc_small.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/no-script-firefox-add-on/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/noscriptaddon_logo.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/firefox/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/firefox_logo.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/notepad/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/notepadplusplus_logo.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/divx/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/divx_logo.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/vlc/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/vlc_logo.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/driver-signature-enforcement-overrider-1-3b/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/dseo.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/i8kfangui/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/i8kfangui_logo_small.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/windirstat/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/windirstat_small.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/7-zip/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/7zip.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/powershell-remote-file-query/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
@@ -358,209 +462,175 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/7-zip/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/7zip.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/windirstat/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/windirstat_small.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/i8kfangui/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/i8kfangui_logo_small.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/driver-signature-enforcement-overrider-1-3b/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/dseo.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/vlc/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/vlc_logo.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/divx/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/divx_logo.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/notepad/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/notepadplusplus_logo.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/firefox/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/firefox_logo.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/no-script-firefox-add-on/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/noscriptaddon_logo.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/openoffice-org/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/writer_small.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/calc_small.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/software-essentials-for-any-windows-machine/]]></loc>
+		<loc><![CDATA[/2012/03/how-to-windows-server-2008-iis-7-part-2-secure-ftp-setup/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/powershell-remote-file-query/]]></loc>
+		<loc><![CDATA[/2012/03/how-to-iis-7-quick-install-on-windows-server-2008-r2/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/04/iis-7-404-file-not-found-when-the-file-really-does-exist/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/04/IIS-Console_small.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/04/IIS-Mimetype_small.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/04/getting-around-mobile-sites-with-dolphin-browser-hd-on-android/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/04/screenshot-1335084600046-168x300.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/04/screenshot-1335084674775-168x300.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/04/droid-3-as-a-3g-desktop-using-bluetooth-hdmi/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/04/android_graphic-300x225.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/04/20120421_182538-300x226.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/04/20120422_122716-300x129.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/05/song-from-the-new-internet-explorer-9-ie9-commercial/]]></loc>
+		<loc><![CDATA[/2013/01/nintendo-wii-homebrew-soft-hack/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/06/windows-server-2008-r2-iis-7-and-smtp-explained/]]></loc>
+		<loc><![CDATA[/2013/01/quick-and-easy-backup-for-vmware-esxi-5-1-using-veeam-backup-replication-6-5/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/07/samsung-galaxy-s3-the-best-android-phone-out-there-i-think-so/]]></loc>
+		<loc><![CDATA[/2013/01/vmware-esxi-5-1-install-and-basic-configuration-dell-poweredge-2950-gii-video/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/07/Samsung_Galaxy_S3_08-380-75.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/01/esxi_booted_up-300x225.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/01/HTTP_ESXi-296x300.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/01/vsphere_login-300x267.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/01/vsphere_client-300x260.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/07/crosman-1322-air-pistol-with-a-few-mods/]]></loc>
+		<loc><![CDATA[/2012/12/drac-5-install-on-a-dell-poweredge-2950-gii-with-basic-configuration-and-demo/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/12/dell-powerconnect-5324-cable-tips-basic-setup-and-configuration-via-putty/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/12/lock-picking-tools-review-great-kits-for-getting-started/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/07/1322_redot-300x139.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/12/pickset_1-300x171.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/07/1322_reddot2-300x193.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/12/pickset_1_2-200x300.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/07/1322_ncstarredot-300x225.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/12/pickset_2-300x243.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/07/1322_reddotflight-300x169.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/12/pickset_3-300x217.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/12/pickset_3_2-300x297.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/12/benjamin-trail-np-bi-pod-install/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/12/20121209_151222-300x154.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/12/20121209_151305-150x150.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/12/20121209_151239-162x300.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/12/20121209_151255-225x300.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/12/20121209_151348-300x225.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/09/benjamin-trail-np-22-shooting-predator-polymags/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/09/benjamin-trail-np-review-with-jsb-monsters-polymags-crosman-hollow-points-pointed-and-gamo-rocket-ammo/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/09/2012-09-14_17-25-04_985_2.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/09/2012-09-14_17-26-04_635-150x150.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/09/2012-09-14_17-23-20_682_2.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/09/2012-09-14_18-34-57_990-300x211.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/09/2012-09-14_17-24-17_365-300x135.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/09/serviio-org-media-server/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/09/iain-sinclairs-card-sharp-2-a-stealthy-pocket-knife-like-you-have-never-seen-before/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/09/cardsharp_1-300x129.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/09/cardsharp_2-300x130.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/08/veeam-backup-recovery-v6-free-install-unable-to-install-new-sql-instance-error/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/08/error-300x290.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -606,164 +676,94 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/08/veeam-backup-recovery-v6-free-install-unable-to-install-new-sql-instance-error/]]></loc>
+		<loc><![CDATA[/2012/07/crosman-1322-air-pistol-with-a-few-mods/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/08/error-300x290.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/07/1322_redot-300x139.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/07/1322_reddot2-300x193.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/07/1322_ncstarredot-300x225.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/07/1322_reddotflight-300x169.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/09/iain-sinclairs-card-sharp-2-a-stealthy-pocket-knife-like-you-have-never-seen-before/]]></loc>
+		<loc><![CDATA[/2012/07/samsung-galaxy-s3-the-best-android-phone-out-there-i-think-so/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/09/cardsharp_1-300x129.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/09/cardsharp_2-300x130.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/07/Samsung_Galaxy_S3_08-380-75.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/09/serviio-org-media-server/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/09/benjamin-trail-np-review-with-jsb-monsters-polymags-crosman-hollow-points-pointed-and-gamo-rocket-ammo/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/09/2012-09-14_17-25-04_985_2.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/09/2012-09-14_17-26-04_635-150x150.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/09/2012-09-14_17-23-20_682_2.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/09/2012-09-14_18-34-57_990-300x211.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/09/2012-09-14_17-24-17_365-300x135.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/09/benjamin-trail-np-22-shooting-predator-polymags/]]></loc>
+		<loc><![CDATA[/2012/06/windows-server-2008-r2-iis-7-and-smtp-explained/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/12/benjamin-trail-np-bi-pod-install/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/12/20121209_151222-300x154.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/12/20121209_151305-150x150.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/12/20121209_151239-162x300.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/12/20121209_151255-225x300.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/12/20121209_151348-300x225.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/12/lock-picking-tools-review-great-kits-for-getting-started/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/12/pickset_1-300x171.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/12/pickset_1_2-200x300.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/12/pickset_2-300x243.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/12/pickset_3-300x217.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/12/pickset_3_2-300x297.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/12/dell-powerconnect-5324-cable-tips-basic-setup-and-configuration-via-putty/]]></loc>
+		<loc><![CDATA[/2012/05/song-from-the-new-internet-explorer-9-ie9-commercial/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/12/drac-5-install-on-a-dell-poweredge-2950-gii-with-basic-configuration-and-demo/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/01/vmware-esxi-5-1-install-and-basic-configuration-dell-poweredge-2950-gii-video/]]></loc>
+		<loc><![CDATA[/2012/04/droid-3-as-a-3g-desktop-using-bluetooth-hdmi/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/01/esxi_booted_up-300x225.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/04/android_graphic-300x225.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/01/HTTP_ESXi-296x300.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/04/20120421_182538-300x226.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/01/vsphere_login-300x267.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/01/vsphere_client-300x260.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2012/04/20120422_122716-300x129.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/01/quick-and-easy-backup-for-vmware-esxi-5-1-using-veeam-backup-replication-6-5/]]></loc>
+		<loc><![CDATA[/2012/04/getting-around-mobile-sites-with-dolphin-browser-hd-on-android/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/04/screenshot-1335084600046-168x300.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/04/screenshot-1335084674775-168x300.png]]>			</image:loc>
+		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/01/nintendo-wii-homebrew-soft-hack/]]></loc>
+		<loc><![CDATA[/2012/04/iis-7-404-file-not-found-when-the-file-really-does-exist/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:20+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/04/IIS-Console_small.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/04/IIS-Mimetype_small.png]]>			</image:loc>
+		</image:image>
 	</url>
 	<url>
 		<loc><![CDATA[/2013/04/iis-7-web-farm-basics-with-arr-nlb-and-mysql/]]></loc>
@@ -784,63 +784,183 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/04/making-bootable-usb-drives-from-iso-images-in-minutes-with-rufus/]]></loc>
+		<loc><![CDATA[/2013/08/setting-up-a-dedicated-minecraft-server-video/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/04/rufus_thumb.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/08/server_desktop.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/04/rufus_thumb.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/08/server_desktop.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/08/minecraft_server.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/08/serverproperties.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/08/firewall.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/04/powershell-simple-mass-shutdownreboot-script-with-menu-status-check-video/]]></loc>
+		<loc><![CDATA[/2013/08/samsung-note-2-mobile-desktop-with-a-bluetooth-keyboardmouse-and-mhl/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/04/Server_RS_script_thumb2.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/08/screen_shot.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/04/Server_RS_script_thumb.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/08/screen_shot-500x279.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/04/dell-cs24-sc-first-steps-with-the-on-board-baseboard-management-controller-bmc-ipmiview-video/]]></loc>
+		<loc><![CDATA[/2013/08/samsung-note-2-hdmivga-out-to-a-tvcomputer-monitor-via-mhl/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/04/IPMIView_Sensors_thumb.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/08/Cable_setup.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/04/IPMIView_Sensors_thumb.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/04/IPMIView_Reboot_thumb.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/08/Cable_setup-525x292.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/05/using-php-to-display-all-server-variables/]]></loc>
+		<loc><![CDATA[/2013/07/serviidroid-remotely-control-your-serviio-server-via-android-video/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/05/php.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/07/serviidroid_feat_small.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/07/serviio-plugin-install-stream-youtube-and-twitch-tvjustin-tv-channels-to-ps3-xbox-360-android/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/07/serviio_plugin_ss2.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/05/php.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/07/serviio_plugin_ss2.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/07/how-to-building-virtual-machines-with-vmware-esxi-5-1-video/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/07/vsphere.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/07/vsphere.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/07/ultimate-serviio-media-server-setup-guide-stream-to-ps3-xbox-360-android/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/07/Serviio_feat.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/07/serviio_info_network_feat.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/07/Serviio_feat.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/06/setting-up-remote-desktop-for-easy-access-via-pc-or-android/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/06/RDP_feat.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/06/RDP_feat.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/06/issues-connecting-to-the-dell-cs-24sc-bmc-web-management/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/06/CS24_BMCTip.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/06/CS24_BMCTip.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/06/how-to-dell-cs24-sc-bmc-ikvm-access/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/06/new_servers_feature.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/06/new_servers_feature.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/05/make-a-background-image-stretch-or-adjust-with-css/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/05/wordpress_bgstretch_thumb.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/05/wordpress_bgstretch_thumb.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/05/torque-for-android-connect-your-android-to-your-car-via-bluetooth/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/05/Torque_thumb.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/05/Torque_thumb.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -936,183 +1056,63 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/05/make-a-background-image-stretch-or-adjust-with-css/]]></loc>
+		<loc><![CDATA[/2013/05/using-php-to-display-all-server-variables/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/05/wordpress_bgstretch_thumb.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/05/php.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/05/wordpress_bgstretch_thumb.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/05/php.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/05/torque-for-android-connect-your-android-to-your-car-via-bluetooth/]]></loc>
+		<loc><![CDATA[/2013/04/dell-cs24-sc-first-steps-with-the-on-board-baseboard-management-controller-bmc-ipmiview-video/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/05/Torque_thumb.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/04/IPMIView_Sensors_thumb.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/05/Torque_thumb.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/04/IPMIView_Sensors_thumb.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/04/IPMIView_Reboot_thumb.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/06/how-to-dell-cs24-sc-bmc-ikvm-access/]]></loc>
+		<loc><![CDATA[/2013/04/powershell-simple-mass-shutdownreboot-script-with-menu-status-check-video/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/06/new_servers_feature.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/04/Server_RS_script_thumb2.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/06/new_servers_feature.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/04/Server_RS_script_thumb.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/06/issues-connecting-to-the-dell-cs-24sc-bmc-web-management/]]></loc>
+		<loc><![CDATA[/2013/04/making-bootable-usb-drives-from-iso-images-in-minutes-with-rufus/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/06/CS24_BMCTip.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/04/rufus_thumb.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/06/CS24_BMCTip.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/06/setting-up-remote-desktop-for-easy-access-via-pc-or-android/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/06/RDP_feat.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/06/RDP_feat.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/07/ultimate-serviio-media-server-setup-guide-stream-to-ps3-xbox-360-android/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/07/Serviio_feat.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/07/serviio_info_network_feat.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/07/Serviio_feat.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/07/how-to-building-virtual-machines-with-vmware-esxi-5-1-video/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/07/vsphere.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/07/vsphere.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/07/serviio-plugin-install-stream-youtube-and-twitch-tvjustin-tv-channels-to-ps3-xbox-360-android/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/07/serviio_plugin_ss2.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/07/serviio_plugin_ss2.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/07/serviidroid-remotely-control-your-serviio-server-via-android-video/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/07/serviidroid_feat_small.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/08/samsung-note-2-hdmivga-out-to-a-tvcomputer-monitor-via-mhl/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/08/Cable_setup.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/08/Cable_setup-525x292.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/08/samsung-note-2-mobile-desktop-with-a-bluetooth-keyboardmouse-and-mhl/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/08/screen_shot.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/08/screen_shot-500x279.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/08/setting-up-a-dedicated-minecraft-server-video/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:28:50+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/08/server_desktop.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/08/server_desktop.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/08/minecraft_server.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/08/serverproperties.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/08/firewall.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2013/04/rufus_thumb.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -1134,163 +1134,17 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2013/09/customizing-minecraft-with-texture-packs-video/]]></loc>
+		<loc><![CDATA[/2014/05/dell-cs24-sc-bios-bmc-v2-5-firmware-download/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/09/chromahills1.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2014/05/DSC00713.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/09/chromahills1.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/09/manually-unlock-a-trailblazer-lift-gate-fix-stuck-gate-video/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/09/tbss_manualunlock.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/09/what-is-esxi-video/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/09/what_isEXSi.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/09/iis-77-5-hardening-ssl-tls-windows-server-2008-r2/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/09/iis7_hardeningssltls.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/09/steams-big-picture/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/09/valve_editjpg.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/09/iis-77-5-configuring-php-via-fastcgi-on-windows-server-2008-r2/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/09/php_feature.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/09/module_mapping.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2013/10/android-ip-security-cam-with-motion-detection-and-recording/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2013/10/screen_shot.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2014/01/dell-cs24-esxi-5-5-install-stuck-relocating-modules-and-starting-up-the-kernel/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/esxi55_feat1.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/stuck_screen_thumb.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/shift-o-500x378.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/ignoreheadless_install-500x377.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/loading-500x378.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/esxi-f2-500x377.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/enable_shell-500x378.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/esxi_shell-500x379.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2014/01/using-powershell-to-filter-and-sort-iis-binding-info/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/iis_pslogo_edit.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/gci_sites-500x113.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/gci_sites2-500x78.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/gci_sites3-500x49.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/webbinding-500x113.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/webbinding2-500x80.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2014/01/simple-bginfo-ad-logon-script/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/bginfo_feat.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/01/bginfo-500x313.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2014/05/DSC00713-500x350.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -1336,63 +1190,203 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2014/05/dell-cs24-sc-bios-bmc-v2-5-firmware-download/]]></loc>
+		<loc><![CDATA[/2014/01/simple-bginfo-ad-logon-script/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/05/DSC00713.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/bginfo_feat.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/05/DSC00713-500x350.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/bginfo-500x313.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2014/07/powershell-script-find-the-25-largest-files-and-list-folder-sizes-for-any-drive/]]></loc>
+		<loc><![CDATA[/2014/01/using-powershell-to-filter-and-sort-iis-binding-info/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/iis_pslogo_edit.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/gci_sites-500x113.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/gci_sites2-500x78.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/gci_sites3-500x49.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/webbinding-500x113.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/webbinding2-500x80.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2014/01/dell-cs24-esxi-5-5-install-stuck-relocating-modules-and-starting-up-the-kernel/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/esxi55_feat1.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/stuck_screen_thumb.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/shift-o-500x378.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/ignoreheadless_install-500x377.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/loading-500x378.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/esxi-f2-500x377.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/enable_shell-500x378.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2014/01/esxi_shell-500x379.png]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/10/android-ip-security-cam-with-motion-detection-and-recording/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/10/screen_shot.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/09/iis-77-5-configuring-php-via-fastcgi-on-windows-server-2008-r2/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/09/php_feature.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/09/module_mapping.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/09/steams-big-picture/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/09/valve_editjpg.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/09/iis-77-5-hardening-ssl-tls-windows-server-2008-r2/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/09/iis7_hardeningssltls.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/09/what-is-esxi-video/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/09/what_isEXSi.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/09/manually-unlock-a-trailblazer-lift-gate-fix-stuck-gate-video/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/09/tbss_manualunlock.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2013/09/customizing-minecraft-with-texture-packs-video/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:24:33+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/09/chromahills1.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2013/09/chromahills1.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2015/10/hardening-ssl-tls-connections-on-windows-server-2008-r2-2012-r2/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:24:32+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/07/largestFilesandFolders.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2015/10/SSL-Scan-Main.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2015/10/SSL-Scan-Main-500x338.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2015/10/Schannel-registry-500x281.png]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2015/10/IISCrypto-Arrows1-500x387.png]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2014/07/testing-smtp-with-telnet-and-powershell-cheat-sheet/]]></loc>
+		<loc><![CDATA[/2015/08/dell-cs24-sc-bmc-remote-control-not-working-change-your-java-version/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:24:32+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/07/20140707_2330421.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2015/08/KVM-working.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2014/07/20140707_2330421-500x324.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2015/05/fix-obsolete-cryptography-warning-in-chrome-on-iis-8/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:24:32+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/05/obsolete_feature.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2015/08/KVM-working-500x376.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/05/obsolete.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/05/iis_crypto1-500x387.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/05/modern.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2015/08/Auth-Failure-500x376.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -1418,43 +1412,49 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2015/08/dell-cs24-sc-bmc-remote-control-not-working-change-your-java-version/]]></loc>
+		<loc><![CDATA[/2015/05/fix-obsolete-cryptography-warning-in-chrome-on-iis-8/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:24:32+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/08/KVM-working.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2015/05/obsolete_feature.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/08/KVM-working-500x376.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2015/05/obsolete.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/08/Auth-Failure-500x376.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2015/05/iis_crypto1-500x387.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2015/05/modern.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2015/10/hardening-ssl-tls-connections-on-windows-server-2008-r2-2012-r2/]]></loc>
+		<loc><![CDATA[/2014/07/testing-smtp-with-telnet-and-powershell-cheat-sheet/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:24:32+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/10/SSL-Scan-Main.png]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2014/07/20140707_2330421.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/10/SSL-Scan-Main-500x338.png]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2014/07/20140707_2330421-500x324.jpg]]>			</image:loc>
 		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2014/07/powershell-script-find-the-25-largest-files-and-list-folder-sizes-for-any-drive/]]></loc>
+		<lastmod><![CDATA[2026-09-01T02:24:32+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/10/Schannel-registry-500x281.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/10/IISCrypto-Arrows1-500x387.png]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2014/07/largestFilesandFolders.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -3670,24 +3670,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2015/12/veeam-backup-replication-8-fails-when-accessing-esxi-6-hosts-directly-failed-to-login-unknown-api-version-format-dev/]]></loc>
-		<lastmod><![CDATA[2017-04-13T09:03:38+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/12/Veeam-error.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/12/Veeam-error-500x353.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2015/12/putty-500x169.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2016/02/iis-8-with-ecc-certificates-increasing-your-ssl-security-on-windows-server-2012/]]></loc>
 		<lastmod><![CDATA[2017-04-13T09:03:38+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -3762,41 +3744,43 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2016/06/modifying-http-response-headers-in-iis-8-with-url-rewrite/]]></loc>
+		<loc><![CDATA[/2015/12/veeam-backup-replication-8-fails-when-accessing-esxi-6-hosts-directly-failed-to-login-unknown-api-version-format-dev/]]></loc>
+		<lastmod><![CDATA[2017-04-13T09:03:38+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2015/12/Veeam-error.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2015/12/Veeam-error-500x353.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2015/12/putty-500x169.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2017/01/vmware-esxi-6-crashes-during-install-on-dell-c2100-pf-exception-14-in-world-32768/]]></loc>
 		<lastmod><![CDATA[2017-04-13T09:03:37+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/06/wpscan1.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2017/01/ESXi-6-Error-Exception-14-feat.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/06/wpscan1-500x498.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2017/01/ESXi-6-Error-Exception-14-500x387.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/06/wpscan2-500x244.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2017/01/PCI-Configuration-500x394.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/06/url-rewrite1-1-500x233.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/06/url-rewrite2-500x232.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/06/server-header-rule-500x486.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/06/x-powered-by-header-rule-500x486.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/06/wp-scan-final-500x499.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2017/01/VT-d-Dsiabled-500x394.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>
@@ -3858,25 +3842,41 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2017/01/vmware-esxi-6-crashes-during-install-on-dell-c2100-pf-exception-14-in-world-32768/]]></loc>
+		<loc><![CDATA[/2016/06/modifying-http-response-headers-in-iis-8-with-url-rewrite/]]></loc>
 		<lastmod><![CDATA[2017-04-13T09:03:37+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2017/01/ESXi-6-Error-Exception-14-feat.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2016/06/wpscan1.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2017/01/ESXi-6-Error-Exception-14-500x387.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2016/06/wpscan1-500x498.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2017/01/PCI-Configuration-500x394.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2016/06/wpscan2-500x244.jpg]]>			</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>
-				<![CDATA[/wp-content/uploads/2017/01/VT-d-Dsiabled-500x394.jpg]]>			</image:loc>
+				<![CDATA[/wp-content/uploads/2016/06/url-rewrite1-1-500x233.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/06/url-rewrite2-500x232.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/06/server-header-rule-500x486.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/06/x-powered-by-header-rule-500x486.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/06/wp-scan-final-500x499.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 </urlset>
