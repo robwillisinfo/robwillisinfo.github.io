@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- This sitemap was dynamically generated on December 7, 2026 at 12:21 AM by All in One SEO v5.0.6.2 - the original SEO plugin for WordPress. -->
+<!-- This sitemap was dynamically generated on December 7, 2026 at 12:57 AM by All in One SEO v5.0.6.2 - the original SEO plugin for WordPress. -->
 
 <?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
 <urlset
@@ -7,6 +7,78 @@
 	xmlns:xhtml="http://www.w3.org/1999/xhtml"
 	xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
 >
+	<url>
+		<loc><![CDATA[/2016/05/installing-elasticsearch-logstash-and-kibana-elk-on-windows-server-2012-r2/]]></loc>
+		<lastmod><![CDATA[2026-12-07T06:57:15+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/kibana.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/1-JDK-Install-Path.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/3-JAVA-HOME-Variable-500x387.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/2-ELK-Files-Unzipped-to-C-500x309.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/4-Elasticsearch-Install-500x368.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/5-Elasticsearch-Test-In-Browser-500x249.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/6-Logstash-App-Tab.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/7-Logstash-Details-Tab.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/8-Logstash-Depend-Tab.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/9-Logstash-Complete.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/10-Kibana-500x303.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/11-Kibana-Indices-500x303.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/12-Kibana-Data-500x304.jpg]]>			</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2016/05/kibana-500x249.jpg]]>			</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc><![CDATA[/2012/03/how-to-rooting-a-moto-droid-3-with-the-one-click-method/]]></loc>
+		<lastmod><![CDATA[2026-12-07T06:45:14+00:00]]></lastmod>
+		<changefreq><![CDATA[weekly]]></changefreq>
+		<priority><![CDATA[0.7]]></priority>
+		<image:image>
+			<image:loc>
+				<![CDATA[/wp-content/uploads/2012/03/droid_3.jpg]]>			</image:loc>
+		</image:image>
+	</url>
 	<url>
 		<loc><![CDATA[/2026/08/goodbye-windows-hello-desktop-linux/]]></loc>
 		<lastmod><![CDATA[2026-09-01T06:38:21+00:00]]></lastmod>
@@ -284,16 +356,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/how-to-rooting-a-moto-droid-3-with-the-one-click-method/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:57+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/droid_3.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2012/03/how-to-setting-up-a-ps3-media-server/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:57+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -316,26 +378,6 @@
 		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
 		<priority><![CDATA[0.7]]></priority>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/driver-signature-enforcement-overrider-1-3b/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/dseo.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/i8kfangui/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/i8kfangui_logo_small.jpg]]>			</image:loc>
-		</image:image>
 	</url>
 	<url>
 		<loc><![CDATA[/2012/03/powershell-remote-file-query/]]></loc>
@@ -3121,68 +3163,6 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2016/03/drives-shot-500x284.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2016/05/installing-elasticsearch-logstash-and-kibana-elk-on-windows-server-2012-r2/]]></loc>
-		<lastmod><![CDATA[2022-06-27T04:52:18+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/kibana.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/1-JDK-Install-Path.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/3-JAVA-HOME-Variable-500x387.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/2-ELK-Files-Unzipped-to-C-500x309.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/4-Elasticsearch-Install-500x368.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/5-Elasticsearch-Test-In-Browser-500x249.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/6-Logstash-App-Tab.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/7-Logstash-Details-Tab.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/8-Logstash-Depend-Tab.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/9-Logstash-Complete.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/10-Kibana-500x303.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/11-Kibana-Indices-500x303.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/12-Kibana-Data-500x304.jpg]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2016/05/kibana-500x249.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>

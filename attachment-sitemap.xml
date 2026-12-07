@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- This sitemap was dynamically generated on December 7, 2026 at 12:21 AM by All in One SEO v5.0.6.2 - the original SEO plugin for WordPress. -->
+<!-- This sitemap was dynamically generated on December 7, 2026 at 12:57 AM by All in One SEO v5.0.6.2 - the original SEO plugin for WordPress. -->
 
 <?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
 <urlset
@@ -8795,36 +8795,6 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2012/03/wallpaper22.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/driver-signature-enforcement-overrider-1-3b/dseo/]]></loc>
-		<lastmod><![CDATA[2012-03-25T07:51:55+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/dseo.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/i8kfangui/i8kfangui_logo_small/]]></loc>
-		<lastmod><![CDATA[2012-03-25T07:29:24+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/i8kfangui_logo_small.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/i8kfangui/i8kfangui_logo/]]></loc>
-		<lastmod><![CDATA[2012-03-25T07:29:23+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/i8kfangui_logo.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- This sitemap was dynamically generated on December 7, 2026 at 12:21 AM by All in One SEO v5.0.6.2 - the original SEO plugin for WordPress. -->
+<!-- This sitemap was dynamically generated on December 7, 2026 at 12:57 AM by All in One SEO v5.0.6.2 - the original SEO plugin for WordPress. -->
 
 <?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<sitemap>
 		<loc><![CDATA[/addl-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2026-09-01T06:38:21+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-07T06:57:15+00:00]]></lastmod>
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[/post-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2026-09-01T06:38:21+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-07T06:57:15+00:00]]></lastmod>
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[/page-sitemap.xml]]></loc>
@@ -21,10 +21,10 @@
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[/category-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2026-09-01T06:38:21+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-07T06:57:15+00:00]]></lastmod>
 	</sitemap>
 	<sitemap>
 		<loc><![CDATA[/post_tag-sitemap.xml]]></loc>
-		<lastmod><![CDATA[2026-09-01T06:38:21+00:00]]></lastmod>
+		<lastmod><![CDATA[2026-12-07T06:57:15+00:00]]></lastmod>
 	</sitemap>
 </sitemapindex>
