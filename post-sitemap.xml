@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- This sitemap was dynamically generated on December 6, 2026 at 10:01 PM by All in One SEO v5.0.6.1 - the original SEO plugin for WordPress. -->
+<!-- This sitemap was dynamically generated on December 7, 2026 at 12:21 AM by All in One SEO v5.0.6.2 - the original SEO plugin for WordPress. -->
 
 <?xml-stylesheet type="text/xsl" href="/main-sitemap.xsl"?>
 <urlset
@@ -318,70 +318,6 @@
 		<priority><![CDATA[0.7]]></priority>
 	</url>
 	<url>
-		<loc><![CDATA[/2012/03/openoffice-org/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/writer_small.png]]>			</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/calc_small.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/no-script-firefox-add-on/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/noscriptaddon_logo.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/firefox/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/firefox_logo.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/notepad/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/notepadplusplus_logo.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/divx/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/divx_logo.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/vlc/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/vlc_logo.png]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc><![CDATA[/2012/03/driver-signature-enforcement-overrider-1-3b/]]></loc>
 		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
 		<changefreq><![CDATA[weekly]]></changefreq>
@@ -399,26 +335,6 @@
 		<image:image>
 			<image:loc>
 				<![CDATA[/wp-content/uploads/2012/03/i8kfangui_logo_small.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/windirstat/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/windirstat_small.jpg]]>			</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc><![CDATA[/2012/03/7-zip/]]></loc>
-		<lastmod><![CDATA[2026-09-01T02:29:56+00:00]]></lastmod>
-		<changefreq><![CDATA[weekly]]></changefreq>
-		<priority><![CDATA[0.7]]></priority>
-		<image:image>
-			<image:loc>
-				<![CDATA[/wp-content/uploads/2012/03/7zip.jpg]]>			</image:loc>
 		</image:image>
 	</url>
 	<url>

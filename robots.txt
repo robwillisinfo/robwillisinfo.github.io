@@ -3,5 +3,5 @@ Disallow: /wp-admin/
 Allow: /wp-admin/admin-ajax.php
 Disallow: /wp-content/uploads/wpo/wpo-plugins-tables-list.json
 
-Sitemap: https://web.robwillis.info/sitemap.xml
-Sitemap: https://web.robwillis.info/sitemap.rss
+Sitemap: https://robwillis.info/sitemap.xml
+Sitemap: https://robwillis.info/sitemap.rss
